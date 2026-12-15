@@ -1,1 +1,1 @@
-bug fixed successfully
+error handling improve
