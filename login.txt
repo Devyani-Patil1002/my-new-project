@@ -1,2 +1,5 @@
 login page created
+<<<<<<< HEAD
 login authentication added
+=======
+>>>>>>> 8d6ee92 (1st login commit)
