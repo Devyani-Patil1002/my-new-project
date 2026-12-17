@@ -1,1 +1,13 @@
+<<<<<<< HEAD
 welcome to my guthub
+=======
+login page created
+<<<<<<< HEAD
+<<<<<<< HEAD
+login authentication added
+=======
+>>>>>>> 8d6ee92 (1st login commit)
+=======
+login authentication added
+>>>>>>> 4dfbfe1 (2nd login commit)
+>>>>>>> 9c9439ebf12dd015321e1a138ab1186bac3f347e
